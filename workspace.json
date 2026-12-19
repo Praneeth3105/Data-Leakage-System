@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-18T04:30:36.011Z",
-  "generatedAtEpochMs": 1797568236011,
+  "generatedAt": "2026-12-19T04:59:28.446Z",
+  "generatedAtEpochMs": 1797656368446,
   "generator": {
     "name": "Code Janitor",
     "feature": "workspace-memory"
@@ -14,7 +14,7 @@
   "workspace": {
     "name": "Data Leakage System",
     "root": "d:\\Engineering Projects\\Data Leakage System\\Data Leakage System",
-    "activeFile": "app.py",
+    "activeFile": ".gitignore",
     "refreshReason": "startup",
     "outputFiles": {
       "markdown": "graphify-out/WORKSPACE_MEMORY.md",
@@ -22,7 +22,6 @@
       "structuredManifest": "workspace.json"
     },
     "suggestedStartingPoints": [
-      "app.py",
       ".gitignore",
       "README.md",
       "venv/Lib/site-packages/flask/sansio/README.md"
@@ -28209,17 +28208,17 @@
   "recentChanges": [],
   "hotFiles": [],
   "git": {
-    "available": false,
-    "branch": "",
-    "headSummary": "",
+    "available": true,
+    "branch": "main",
+    "headSummary": "2026-12-18 3962086 first commit",
     "statusSummary": "",
     "changedFileCount": 0,
     "statusLines": [],
-    "error": "fatal: not a git repository (or any of the parent directories): .git"
+    "error": ""
   },
   "github": {
-    "available": false,
-    "summary": "Could not determine the GitHub repository from origin remote: fatal: not a git repository (or any of the parent directories): .git"
+    "available": true,
+    "summary": "GitHub Repository: Praneeth3105/Data-Leakage-System\nVisibility: public | Default branch: main\nStars: 0 | Forks: 0 | Open issues: 0\n\nLatest commit on main:\n- 3962086 by Praneeth3105 on 2026-12-18\n  first commit\n\nURL: https://github.com/Praneeth3105/Data-Leakage-System"
   },
   "graphify": {
     "reportAvailable": false,

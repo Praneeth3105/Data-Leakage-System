@@ -1,6 +1,6 @@
 # Workspace Memory
 This file is maintained automatically by Code Janitor so Claude, Codex, Bob, and any other AI agent can reuse repo context without rescanning everything from scratch.
-Generated: 2026-12-18T04:30:36.011Z
+Generated: 2026-12-19T04:59:28.446Z
 Workspace: Data Leakage System
 Workspace root: d:\Engineering Projects\Data Leakage System\Data Leakage System
 Refresh reason: startup
@@ -18,11 +18,11 @@ Structured manifest: workspace.json
 - Graphify graph: not available yet
 - Last activity: no tracked activity yet
 ## Workspace Focus
-- Active file in focus: app.py
+- Active file in focus: .gitignore
 - Hottest files right now: none yet
-- Suggested starting points: app.py, .gitignore, README.md, venv/Lib/site-packages/flask/sansio/README.md
+- Suggested starting points: .gitignore, README.md, venv/Lib/site-packages/flask/sansio/README.md
 ## Current Workspace
-- Active file: app.py
+- Active file: .gitignore
 - Tracked files in snapshot: 4684
 - Top-level areas: venv (4672), [root] (11), templates (1)
 - Primary file types: .py (2947), .pyi (281), .pyd (197), .mat (110), .a (109), .gz (97), .lib (89), [no extension] (80)
@@ -33,7 +33,7 @@ Structured manifest: workspace.json
 - Logged change events: 0
 - Change mix: none yet
 - Remembered file snapshots: 0
-- Working tree summary: fatal: not a git repository (or any of the parent directories): .git
+- Working tree summary: clean
 ## Tracked Snapshots
 - No remembered file snapshots yet.
 
@@ -44,10 +44,21 @@ Structured manifest: workspace.json
 - No hotspots yet.
 
 ## Git Snapshot
-- fatal: not a git repository (or any of the parent directories): .git
+- Branch: main
+- HEAD: 2026-12-18 3962086 first commit
+- Working tree summary: clean
+- Working tree: clean
 
 ## GitHub Snapshot
-GitHub context unavailable: Could not determine the GitHub repository from origin remote: fatal: not a git repository (or any of the parent directories): .git
+GitHub Repository: Praneeth3105/Data-Leakage-System
+Visibility: public | Default branch: main
+Stars: 0 | Forks: 0 | Open issues: 0
+
+Latest commit on main:
+- 3962086 by Praneeth3105 on 2026-12-18
+  first commit
+
+URL: https://github.com/Praneeth3105/Data-Leakage-System
 
 ## Graphify Snapshot
 Graphify report not found. Generate Graphify output if you want architecture-aware memory excerpts here.
